@@ -1,0 +1,25 @@
+{
+  "name": "alma-bridge-diff",
+  "version": "0.1.0",
+  "description": "Stdio bridge that normalizes ACP agent file edits/writes so Alma's Changes tab and diff stats work out of the box.",
+  "type": "module",
+  "bin": {
+    "alma-bridge-diff": "./bin/alma-bridge-diff.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "alma",
+    "acp",
+    "agent-client-protocol",
+    "diff",
+    "antigravity",
+    "cursor-cli",
+    "gemini-cli"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
